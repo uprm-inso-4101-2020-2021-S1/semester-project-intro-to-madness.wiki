@@ -55,9 +55,9 @@ Voted passed for Thursday 7-8 pm
 **Back end**
 1. Deciding for the back end and front end. Examples for back end: spring boot, flask. 
 2. Considering flask as back end since the implementation for it is simple. Also, Luis Rivera has experience.
-3. According to the poll on discord, python will the code for back end and React by default
+3. According to the poll on discord, python will the code for back end
 
 **Front end**
 1. React
 2. JavaScript
-
+3. For now, React is being considered to be the option for front end
