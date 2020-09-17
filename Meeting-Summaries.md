@@ -45,23 +45,19 @@ Voted passed for Thursday 7-8 pm
 ### Parts.txt: Link of parts in discord app
 
 # Weekly Meeting 9/17
-### Don’t know what prof wants…
+### Deciding on what we have to bring to the professor on the next due date:
+* Unsure on what to bring for the next due date; diagram, coding…
+* Meeting for sunday at 7:00 pm to discuss on what to work based on the professors answers during office hours 
 
 ### Luis Rivera pushed a repository for a python server example to use as an example
 
 ### Front and back end:
 **Back end**
 1. Deciding for the back end and front end. Examples for back end: spring boot, flask. 
-2. Considering flask as back end since the implementation for it is simple. Also, Luis Rivera has experience. 
+2. Considering flask as back end since the implementation for it is simple. Also, Luis Rivera has experience.
+3. According to the poll on discord, python will the code for back end and React by default
 
 **Front end**
 1. React
 2. Javascript
 
-### According to the poll on discord, python will the code for back end and React by default
-
-### Amazon CE2, heroku; possible services for deployment servers
-
-### Unsure on what to bring for the next due date; diagram, coding…
-
-### Meeting for sunday at 7:00 pm to discuss on what to work based on the professors answers during office hours 
