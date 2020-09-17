@@ -53,6 +53,7 @@ Voted passed for Thursday 7-8 pm
 **Back end**
 1. Deciding for the back end and front end. Examples for back end: spring boot, flask. 
 2. Considering flask as back end since the implementation for it is simple. Also, Luis Rivera has experience. 
+
 **Front end**
 1. React
 2. Javascript
