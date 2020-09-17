@@ -36,7 +36,7 @@ Voted passed for Thursday 7-8 pm
 
 # Weekly Meeting 9/10
 
-## Discussing about the inclusion of descriptive, informative, and analytical. 
+### Discussing about the inclusion of descriptive, informative, and analytical. 
 
 * Three parts divided:
 1. Descriptive: Nathaniel, Diego
