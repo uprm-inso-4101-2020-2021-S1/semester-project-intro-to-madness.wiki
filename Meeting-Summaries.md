@@ -47,11 +47,11 @@ Voted passed for Thursday 7-8 pm
 # Weekly Meeting 9/17
 ### Deciding on what we have to bring to the professor on the next due date:
 * Unsure on what to bring for the next due date; diagram, coding…
-* Meeting for sunday at 7:00 pm to discuss on what to work based on the professors answers during office hours 
+* Meeting for Sunday at 7:00 pm to discuss on what to work based on the professors answers during office hours 
 
 ### Luis Rivera pushed a repository for a python server example to use as an example
 
-### Front and back end:
+### Front and back end to use:
 **Back end**
 1. Deciding for the back end and front end. Examples for back end: spring boot, flask. 
 2. Considering flask as back end since the implementation for it is simple. Also, Luis Rivera has experience.
@@ -59,5 +59,5 @@ Voted passed for Thursday 7-8 pm
 
 **Front end**
 1. React
-2. Javascript
+2. JavaScript
 
