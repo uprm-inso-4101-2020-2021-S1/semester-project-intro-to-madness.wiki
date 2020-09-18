@@ -49,7 +49,7 @@ Voted passed for Thursday 7-8 pm
 * Unsure on what to bring for the next due date; diagram, coding…
 * Meeting for Sunday at 7:00 pm to discuss on what to work based on the professors answers during office hours 
 
-### Luis Rivera pushed a repository for a python server example to use as an example
+### Luis Rivera pushed a repository for a python server example
 
 ### Front and back end to use:
 **Back end**
