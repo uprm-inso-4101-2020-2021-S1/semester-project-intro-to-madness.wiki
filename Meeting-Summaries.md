@@ -61,3 +61,6 @@ Voted passed for Thursday 7-8 pm
 1. React
 2. JavaScript
 3. For now, React is being considered to be the option for front end
+
+# Weekly Meeting 9/21
+
