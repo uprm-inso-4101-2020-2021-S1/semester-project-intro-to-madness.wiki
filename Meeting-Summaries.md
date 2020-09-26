@@ -64,3 +64,29 @@ Voted passed for Thursday 7-8 pm
 
 # Weekly Meeting 9/21
 
+### Talked about different possible front-end applications: 
+* React: javascript, 
+* vue.js: javascript
+* Angular: Google, different language support 
+* Flutter: fairly new, library from javascript
+* Django: learning curve moderate…, python framework
+* Bootstrap
+* Tailwindcss
+
+### So far, back-end is flask and front-end is React(temp)
+
+### Next Meeting: 9/22 after 8
+
+# Weekly Meeting 9/25
+
+### Front-End:
+* Talking about Django and React for front-end. Django has been scrapped, React and Angular are considered for * * possible front-end development.
+* React is easier to use but you need to join front-end and back-end while Angular is harder to use. 
+* React was decided that is better to use
+* Useful link for React: https://www.youtube.com/playlist?list=PLDyQo7g0_nsVHmyZZpVJyFn5ojlboVEhE
+
+### Back-End and Storage:
+* Create a login for the user, do a meeting to know how to write the structure
+* Two objects that need to store information, user and items. Creating on threads. 
+* Discussed several ideas for further implementation on the website. 
+* Meeting on 9/26, entities we’re gonna have in storage. Comments, items, users, etc. 
