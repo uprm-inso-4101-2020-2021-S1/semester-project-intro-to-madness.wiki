@@ -93,4 +93,3 @@ Voted passed for Thursday 7-8 pm
 
 # Weekly Meeting 10/2
 * Video recorded during the meeting in Google Meet
-* Link: https://drive.google.com/drive/u/0/shared-with-me
