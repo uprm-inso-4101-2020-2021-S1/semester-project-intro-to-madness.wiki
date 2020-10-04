@@ -90,3 +90,6 @@ Voted passed for Thursday 7-8 pm
 * Two objects that need to store information, user and items. Creating on threads. 
 * Discussed several ideas for further implementation on the website. 
 * Meeting on 9/26, entities we’re gonna have in storage. Comments, items, users, etc. 
+
+# Weekly Meeting 10/2
+* Video recorded during the meeting in Google Meet
